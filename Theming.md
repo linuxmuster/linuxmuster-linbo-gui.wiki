@@ -56,6 +56,7 @@ To create your own theme, follow these steps:
     - `radiobuttonunchecked`
     - `radiobuttondisabled`
 - example:
+  - A fully setup icons dir can be found here: https://github.com/linuxmuster/linuxmuster-linbo-gui/tree/master/fakeroot/icons
 ```
 [colors]
 text=#000000

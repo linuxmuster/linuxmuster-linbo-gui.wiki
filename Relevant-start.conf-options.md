@@ -4,4 +4,4 @@ These are the start.conf options which are relevant for the gui:
 - `GuiDisabled`: `yes` or `no`, for internal use, you will not need this!
 - `BackgroundColor`: hex color, eg `00ff00` for green
 - `ClientDetailsVisibleByDefault`: `yes` or `no`, sets if the client details are always visible or have to be toggled
-- `ThemeConfFile`: see (theming)[theming]
+- `ThemeConfFile`: see [theming](theming)

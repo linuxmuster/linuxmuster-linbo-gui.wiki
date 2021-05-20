@@ -9,7 +9,7 @@ To create your own theme, follow these steps:
 - There are currently two sections: `[colors]` and `[icons]`
 - In these sections you can override default values of colors and icons. Available keys are:
   - `[colors]`:
-    - please note: all colors are automatically calculated from `primary`, `accent` and `text`, so in practice you should only have to change those three.
+    - Please note: all colors are automatically calculated from `primary`, `accent` and `text`, so in practice you should only have to change those three.
     - `primary`
     - `accent`
     - `text`
@@ -19,7 +19,9 @@ To create your own theme, follow these steps:
     - `toolbutton`
     - `disabledtoolbutton`
   - `[icons]`:
-    - Please note: The default icons can be found here: https://github.com/linuxmuster/linuxmuster-linbo-gui/tree/master/resources/icons
+    - Please note: 
+      - The default icons can be found here: https://github.com/linuxmuster/linuxmuster-linbo-gui/tree/master/resources/icons
+      - Only SVG icons are supported!
     - `brandtop`
     - `brandbottom`
     - `back`

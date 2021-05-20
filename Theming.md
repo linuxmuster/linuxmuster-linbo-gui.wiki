@@ -19,6 +19,7 @@ To create your own theme, follow these steps:
     - `toolbutton`
     - `disabledtoolbutton`
   - `[icons]`:
+    - Please note: The default icons can be found here: https://github.com/linuxmuster/linuxmuster-linbo-gui/tree/master/resources/icons
     - `brandtop`
     - `brandbottom`
     - `back`

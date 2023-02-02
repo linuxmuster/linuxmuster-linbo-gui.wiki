@@ -1,9 +1,10 @@
 The linuxmuster-linbo-gui comes with a small theming engine. Through this, the user can adjust colors and icons.
 
 To create your own theme, follow these steps:
-- Create a config in `/srv/linbo/icons` the name is up to you. eg: `/srv/linbo/icons/redAndWhiteTheme.conf`
-- Add the parameter `ThemeConfFile` to the `[LINBO]` section of the start.conf where the value is the name of your config file from (1.). eg:`ThemeConfFile = redAndWhiteTheme.conf`
-- Place all icons you refer to in your config file DIRECTLY in `/srv/linbo/icons`! Not in a subfolder.
+- Create a folder for the theme in `/srv/linbo/gui/themes/mytheme`, where `mytheme` is the name of the theme
+- Create a config in `/srv/linbo/gui/themes/mytheme/theme.conf`
+- Add the parameter `Theme` to the `[LINBO]` section of the start.conf where the value is the name of your theme. eg:`Theme = mytheme`
+- Place all icons you refer to in your config file in `/srv/linbo/gui/themes/mytheme`.
 
 ### The config file
 - There are currently two sections: `[colors]` and `[icons]`
